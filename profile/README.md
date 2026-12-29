@@ -11,6 +11,7 @@
 
   <p>
     <a href="https://medlyf.in"><strong>Website</strong></a> ·
+    <a href="https://github.com/medlyf/medlyf/releases"><strong>Downloads (Windows &amp; macOS)</strong></a> ·
     <a href="mailto:hello@medlyf.in"><strong>Contact</strong></a> ·
     <a href="https://github.com/medlyf/.github/blob/main/SECURITY.md"><strong>Security</strong></a>
   </p>
@@ -51,6 +52,13 @@
 - **Ethical by Design** — Zero doctor referral commissions or cut-practice mechanisms anywhere in the platform.
 - **Multi-Branch Ready** — Strict branch-level data isolation, cross-branch stock transfers, and unified owner reporting.
 - **Consistent Print & Digital Documents** — Branded A4 prescriptions, invoices, lab reports, thermal receipts, and ECC-H branded QR codes.
+
+---
+
+## Downloads
+
+- **Desktop (Windows `.exe` &amp; macOS `.dmg`):** [github.com/medlyf/medlyf/releases](https://github.com/medlyf/medlyf/releases)
+- **Mobile (Android &amp; iOS):** Available via Play Store, App Store, and [medlyf.in/download](https://medlyf.in/download)
 
 ---
 

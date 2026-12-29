@@ -11,6 +11,7 @@
 
   <p>
     <a href="https://medlyf.in"><strong>Website</strong></a> ·
+    <a href="https://github.com/medlyf/medlyf/releases"><strong>Downloads</strong></a> ·
     <a href="mailto:hello@medlyf.in"><strong>hello@medlyf.in</strong></a> ·
     <a href="./SECURITY.md"><strong>Security</strong></a>
   </p>
@@ -32,6 +33,8 @@ This repository hosts the public organization profile and community health files
 ## Links
 
 - **Official Website:** [https://medlyf.in](https://medlyf.in)
+- **Desktop Downloads (Windows `.exe` &amp; macOS `.dmg`):** [https://github.com/medlyf/medlyf/releases](https://github.com/medlyf/medlyf/releases)
+- **Mobile Apps (Android &amp; iOS):** [https://medlyf.in/download](https://medlyf.in/download)
 - **Organization Page:** [https://github.com/medlyf](https://github.com/medlyf)
 - **Contact:** [hello@medlyf.in](mailto:hello@medlyf.in)
 - **Location:** India
