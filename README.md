@@ -34,10 +34,18 @@ This repository hosts the public organization profile and community health files
 
 - **Official Website:** [https://medlyf.in](https://medlyf.in)
 - **Desktop Downloads (Windows `.exe` &amp; macOS `.dmg`):** [https://github.com/medlyf/medlyf/releases](https://github.com/medlyf/medlyf/releases)
-- **Mobile Apps (Android &amp; iOS):** [https://medlyf.in/download](https://medlyf.in/download)
+- **Download Page:** [https://medlyf.in/download](https://medlyf.in/download)
 - **Organization Page:** [https://github.com/medlyf](https://github.com/medlyf)
 - **Contact:** [hello@medlyf.in](mailto:hello@medlyf.in)
 - **Location:** India
+
+## Mobile Apps *(coming soon)*
+
+| App | Google Play (Android) | App Store (iOS) |
+|---|---|---|
+| **Medlyf Partner** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.partner) | [App Store](https://apps.apple.com/app/id6851029648) |
+| **Medlyf Doctor** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.doctor) | [App Store](https://apps.apple.com/app/id6851029953) |
+| **Medlyf Patient** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.patient) | [App Store](https://apps.apple.com/app/id6851030187) |
 
 ## Topics
 

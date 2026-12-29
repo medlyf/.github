@@ -58,7 +58,15 @@
 ## Downloads
 
 - **Desktop (Windows `.exe` &amp; macOS `.dmg`):** [github.com/medlyf/medlyf/releases](https://github.com/medlyf/medlyf/releases)
-- **Mobile (Android &amp; iOS):** Available via Play Store, App Store, and [medlyf.in/download](https://medlyf.in/download)
+- **Download Page:** [medlyf.in/download](https://medlyf.in/download)
+
+| Mobile App | Google Play (Android) | App Store (iOS) |
+|---|---|---|
+| **Medlyf Partner** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.partner) | [App Store](https://apps.apple.com/app/id6851029648) |
+| **Medlyf Doctor** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.doctor) | [App Store](https://apps.apple.com/app/id6851029953) |
+| **Medlyf Patient** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.patient) | [App Store](https://apps.apple.com/app/id6851030187) |
+
+<sub>Mobile store listings are coming soon and will go live upon launch.</sub>
 
 ---
 
