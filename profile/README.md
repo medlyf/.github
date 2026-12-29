@@ -11,7 +11,7 @@
 
   <p>
     <a href="https://medlyf.in"><strong>Website</strong></a> ·
-    <a href="https://github.com/medlyf/medlyf/releases"><strong>Downloads (Windows &amp; macOS)</strong></a> ·
+    <a href="https://medlyf.in/download"><strong>Downloads</strong></a> ·
     <a href="mailto:hello@medlyf.in"><strong>Contact</strong></a> ·
     <a href="https://github.com/medlyf/.github/blob/main/SECURITY.md"><strong>Security</strong></a>
   </p>
@@ -57,16 +57,9 @@
 
 ## Downloads
 
-- **Desktop (Windows `.exe` &amp; macOS `.dmg`):** [github.com/medlyf/medlyf/releases](https://github.com/medlyf/medlyf/releases)
-- **Download Page:** [medlyf.in/download](https://medlyf.in/download)
+Download **Medlyf** for **Windows (`.exe`)**, **macOS (`.dmg`)**, **Android**, and **iOS** from our official download page:
 
-| Mobile App | Google Play (Android) | App Store (iOS) |
-|---|---|---|
-| **Medlyf Partner** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.partner) | [App Store](https://apps.apple.com/app/id6851029648) |
-| **Medlyf Doctor** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.doctor) | [App Store](https://apps.apple.com/app/id6851029953) |
-| **Medlyf Patient** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.patient) | [App Store](https://apps.apple.com/app/id6851030187) |
-
-<sub>Mobile store listings are coming soon and will go live upon launch.</sub>
+👉 **[https://medlyf.in/download](https://medlyf.in/download)**
 
 ---
 
