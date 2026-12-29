@@ -27,8 +27,6 @@ This repository hosts the public organization profile and community health files
 - **Medlyf Doctor** — Chamber kiosk, PIN-protected doctor queue, appointments & digital prescription pad.
 - **Medlyf Diagnostic Lab** — Lab test catalog, bookings & GST-exempt diagnostic reports.
 - **Medlyf Patient** — QR pharmacy lookup, doctor booking, live queue token, prescriptions, invoices & medicine reminders.
-- **Medlyf Central** — HQ administration, subscriptions & directory operations.
-- **Medlyf Affiliate** — Self-service partner referral portal.
 
 ## Links
 

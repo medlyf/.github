@@ -39,8 +39,6 @@
 | **Medlyf Doctor** | Chamber kiosk mode with PIN-protected doctor access, live appointment queue, digital prescription pad, and patient visit history. |
 | **Medlyf Diagnostic Lab** | Lab test catalog, bookings, sample workflow, and GST-exempt diagnostic reports. |
 | **Medlyf Patient** | QR pharmacy lookup, doctor booking, live queue token tracking, digital prescriptions, GST invoices, and medicine reminders. |
-| **Medlyf Central** | HQ administration for subscriptions, plans, and pharmacy/clinic directory operations. |
-| **Medlyf Affiliate** | Self-service partner referral portal for Medlyf growth partners. |
 
 ---
 
